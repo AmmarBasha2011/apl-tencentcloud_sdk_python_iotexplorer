@@ -1,0 +1,20 @@
+{
+  "name": "tencentcloud_sdk_python_iotexplorer",
+  "package": "tencentcloud-sdk-python-iotexplorer",
+  "version": "1.0.0",
+  "title": "مكتبة tencentcloud_sdk_python_iotexplorer للغة APL",
+  "description": "مكتبة tencentcloud_sdk_python_iotexplorer للغة APL. كلمات عربية للغة APL تلف حزمة tencentcloud.",
+  "entry": "tencentcloud_sdk_python_iotexplorer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tencentcloud-sdk-python-iotexplorer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tencentcloud_sdk_python_iotexplorer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tencentcloud_sdk_python_iotexplorer"
+}
